@@ -1,7 +1,7 @@
 (defsystem "rag-backend-cross-encoder"
   :version "0.1.0"
   :description "Cross-encoder reranker for rag-protocol (score-fn / batch-fn)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("rag-protocol")
   :serial t
